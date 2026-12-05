@@ -1,0 +1,8 @@
+build/
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+.vscode/
+sourcemap.json
+*.log

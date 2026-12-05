@@ -1,0 +1,39 @@
+{
+  "name": "ElectricWorld",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "ElectricWorld": {
+        "$className": "Folder",
+        "Shared": { "$path": "src/Shared" },
+        "World": { "$path": "src/world" },
+        "Gameplay": { "$path": "src/gameplay" }
+      }
+    },
+    "ServerScriptService": {
+      "ElectricWorldServer": { "$path": "src/Server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "ElectricWorldClient": { "$path": "src/Client" }
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true,
+        "FallenPartsDestroyHeight": -250
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Technology": "Future",
+        "ClockTime": 15.5,
+        "Brightness": 2.2,
+        "GlobalShadows": true,
+        "EnvironmentDiffuseScale": 0.5,
+        "EnvironmentSpecularScale": 0.4,
+        "ExposureCompensation": 0.05
+      }
+    }
+  }
+}
